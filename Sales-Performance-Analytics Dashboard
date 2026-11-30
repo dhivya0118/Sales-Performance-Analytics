@@ -1,0 +1,43 @@
+# Sales Performance Analytics Dashboard
+
+## Project Overview
+An interactive Sales Performance Analytics Dashboard developed using Power BI and SQL Server to analyze business sales performance, revenue, profitability, and growth trends.
+
+## Tools & Technologies
+- Power BI
+- SQL Server
+- Power Query
+- DAX
+
+## Key Features
+- Total Sales and Total Profit analysis
+- Profit Margin tracking
+- Year-over-Year (YoY) Growth analysis
+- Product and Category performance
+- Regional sales analysis
+- Interactive slicers and drill-through functionality
+
+## Data Preparation
+- Imported sales data into SQL Server.
+- Connected SQL Server to Power BI.
+- Cleaned and transformed data using Power Query.
+- Created a structured data model.
+- Developed calculated measures using DAX.
+
+## Key KPIs
+- Total Sales
+- Total Profit
+- Profit Margin
+- Year-over-Year Growth
+
+## Dashboard Preview
+Dashboard screenshots will be added here.
+
+## Project Files
+The Power BI dashboard, SQL queries, and supporting project files will be uploaded to this repository.
+
+---
+
+**Author:** Dhivyadharshini  
+**Domain:** Data Analytics  
+**Project Type:** Personal Portfolio Project
